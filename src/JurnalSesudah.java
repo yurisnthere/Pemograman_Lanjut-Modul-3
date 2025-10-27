@@ -132,3 +132,6 @@ public class JurnalSesudah {
         System.out.println("Entri berhasil ditambahkan.");
     }
 }
+
+///Tes Comment GIT BARU
+///
